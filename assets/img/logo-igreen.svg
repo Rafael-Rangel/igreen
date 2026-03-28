@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 42" fill="none" aria-hidden="true">
+  <path d="M12 21c0-5 4-9 9-9s9 4 9 9c0 4-2 7-5 9l-4 6-4-6c-3-2-5-5-5-9z" fill="#00a86b"/>
+  <path d="M15 18l-2 3 2 3 2-3-2-3z" fill="#fff" opacity=".9"/>
+  <text x="32" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#00a86b">iGreen</text>
+  <text x="92" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1a1a2e"> Energy</text>
+  <text x="168" y="26" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#6b7280">| Telecom</text>
+</svg>

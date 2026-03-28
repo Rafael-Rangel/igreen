@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Igreen Energy Telecom - Energia solar, telecomunicações e soluções sustentáveis. Economia, inovação e conectividade para sua casa e empresa.">
+  <title>Igreen Energy | Telecom – Energia e Conectividade que Transformam</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Igreen Energy Telecom - Início">
+        <img src="assets/img/igreen-logo-official.png" alt="iGreen Energy | Telecom" class="logo-img" width="189" height="60">
+      </a>
+      <nav class="nav" aria-label="Menu principal">
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#quem-somos">Quem Somos</a></li>
+          <li class="nav-item-dropdown">
+            <a href="#solucoes" class="nav-dropdown-trigger">Soluções <i data-lucide="chevron-down" class="nav-dropdown-arrow" aria-hidden="true"></i></a>
+            <ul class="nav-dropdown">
+              <li><a href="solucoes/conexao-green.html">Conexão Green</a></li>
+              <li><a href="solucoes/conexao-livre.html">Conexão Livre</a></li>
+              <li><a href="solucoes/conexao-solar.html">Conexão Solar</a></li>
+              <li><a href="solucoes/conexao-placas.html">Conexão Placas</a></li>
+              <li><a href="solucoes/conexao-telecom.html">Conexão Telecom</a></li>
+              <li><a href="solucoes/conexao-expansao.html">Conexão Expansão</a></li>
+            </ul>
+          </li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#numeros">Números</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#mapa-calor">Mapa de calor</a></li>
+          <li><a href="#contato" class="btn btn-nav">Solicitar Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=1920&q=80" alt="" class="hero-bg-img" loading="eager">
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content animate">
+          <p class="hero-badge"><i class="fa-solid fa-bolt icon-inline" aria-hidden="true"></i> Energia limpa e conectividade para o seu dia a dia</p>
+          <h1 class="hero-title">Economize na conta de luz e na telefonia <strong>sem investir nada</strong></h1>
+          <p class="hero-subtitle">Conectamos residências e empresas a soluções de energia renovável e telecomunicações com economia real, sustentabilidade e suporte especializado. Tudo 100% digital e sem fidelidade.</p>
+          <div class="hero-ctas">
+            <a href="#contato" class="btn btn-primary btn-lg"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i> Quero economizar agora</a>
+            <a href="#solucoes" class="btn btn-outline btn-lg"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Conhecer soluções</a>
+          </div>
+        </div>
+        <div class="hero-visual animate">
+          <div class="hero-media">
+            <div class="video-shell" data-video-shell>
+              <video class="video-el" id="heroVideo" playsinline preload="metadata" loop aria-label="Vídeo de apresentação iGreen" controlslist="nodownload noplaybackrate">
+                <source src="https://video.wixstatic.com/video/2e2758_5ad86567368946adbadc424d14015ebe/1080p/mp4/file.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo HTML5.
+              </video>
+
+              <button class="video-overlay-play" type="button" aria-label="Reproduzir vídeo" data-video-play>
+                <span class="video-overlay-icon" aria-hidden="true"><i data-lucide="play"></i></span>
+                <span class="video-overlay-text">Assistir com áudio</span>
+              </button>
+
+              <div class="video-controls" data-video-controls>
+                <div class="video-progress">
+                  <input class="video-progress-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progresso do vídeo" data-video-progress>
+                </div>
+
+                <div class="video-controls-row">
+                  <div class="video-controls-left">
+                    <button class="video-btn" type="button" aria-label="Play/Pause" data-video-toggle>
+                      <i data-lucide="play" class="video-icon" data-video-icon="play"></i>
+                      <i data-lucide="pause" class="video-icon is-hidden" data-video-icon="pause"></i>
+                    </button>
+
+                    <button class="video-btn" type="button" aria-label="Ativar/Desativar som" data-video-mute>
+                      <i data-lucide="volume-2" class="video-icon" data-video-icon="volOn"></i>
+                      <i data-lucide="volume-x" class="video-icon is-hidden" data-video-icon="volOff"></i>
+                    </button>
+
+                    <div class="video-volume">
+                      <input class="video-volume-range" type="range" min="0" max="1" value="1" step="0.01" aria-label="Volume" data-video-volume>
+                    </div>
+
+                    <span class="video-time" aria-label="Tempo do vídeo" data-video-time>0:00 / 0:00</span>
+                  </div>
+
+                  <div class="video-controls-right">
+                    <button class="video-btn" type="button" aria-label="Tela cheia" data-video-fullscreen>
+                      <i data-lucide="maximize-2" class="video-icon"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-mini-stats" aria-label="Destaques de economia">
+              <div class="hero-mini-stat">
+                <i class="fa-solid fa-arrow-trend-down" aria-hidden="true"></i>
+                <div>
+                  <strong>Até 20%</strong>
+                  <span>na conta de luz</span>
+                </div>
+              </div>
+              <div class="hero-mini-stat">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <div>
+                  <strong>Sem fidelidade</strong>
+                  <span>e 100% digital</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <i data-lucide="chevron-down" class="icon-scroll"></i>
+        <span>Role para explorar</span>
+      </div>
+    </section>
+
+    <!-- Números -->
+    <section class="section section-numbers" id="numeros">
+      <div class="container">
+        <div class="numbers-inner">
+          <div class="numbers-content">
+            <div class="section-header section-header-light animate">
+              <span class="section-tag">Nossa atuação</span>
+              <h2 class="section-title">Nossa atuação <strong>nacional</strong> que faz a diferença</h2>
+            </div>
+            <div class="numbers-grid">
+              <div class="number-card animate">
+                <div class="number-line">
+                  <span class="number-value" data-count="560000">560.000</span><span class="number-suffix">+</span>
+                </div>
+                <p class="number-label">Clientes ativos</p>
+              </div>
+              <div class="number-card animate">
+                <div class="number-line">
+                  <span class="number-value">20</span><span class="number-suffix">+</span>
+                </div>
+                <p class="number-label">Estados atendidos</p>
+              </div>
+              <div class="number-card animate">
+                <div class="number-line">
+                  <span class="number-value">500</span><span class="number-suffix">+</span>
+                </div>
+                <p class="number-label">Usinas parceiras</p>
+              </div>
+              <div class="number-card animate">
+                <div class="number-line">
+                  <span class="number-value">30</span><span class="number-suffix">mil</span>
+                </div>
+                <p class="number-label">Parceiros iGreen Club</p>
+              </div>
+            </div>
+          </div>
+          <div class="numbers-visual animate">
+            <img src="assets/img/numero.png" alt="Resultados e números que falam por nós — atuação em mais de 20 estados" loading="lazy" width="480" height="360">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona (fluxo / timeline) -->
+    <section class="section section-how" id="como-funciona">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Como funciona</span>
+          <h2 class="section-title">Como funciona a <strong>Conexão Green</strong></h2>
+          <p class="section-lead">Você economiza com energia solar compartilhada, com um processo simples e sem investimentos em placas ou obras.</p>
+        </div>
+
+        <div class="how-flow">
+          <div class="how-flow-line" aria-hidden="true"></div>
+          <article class="how-step animate">
+            <span class="how-step-num" aria-hidden="true">1</span>
+            <div class="how-icon how-icon-fa" aria-hidden="true"><i class="fa-solid fa-sun" aria-hidden="true"></i></div>
+            <h3>A fazenda produz a energia solar</h3>
+          </article>
+          <article class="how-step animate">
+            <span class="how-step-num" aria-hidden="true">2</span>
+            <div class="how-icon how-icon-fa" aria-hidden="true"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+            <h3>A energia é injetada na rede da distribuidora</h3>
+          </article>
+          <article class="how-step animate">
+            <span class="how-step-num" aria-hidden="true">3</span>
+            <div class="how-icon how-icon-fa" aria-hidden="true"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div>
+            <h3>Que distribuirá para sua casa ou empresa</h3>
+          </article>
+          <article class="how-step animate">
+            <span class="how-step-num" aria-hidden="true">4</span>
+            <div class="how-icon how-icon-fa" aria-hidden="true"><i class="fa-solid fa-piggy-bank" aria-hidden="true"></i></div>
+            <h3>Você economiza</h3>
+          </article>
+          <article class="how-step animate">
+            <span class="how-step-num" aria-hidden="true">5</span>
+            <div class="how-icon how-icon-fa" aria-hidden="true"><i class="fa-solid fa-wallet" aria-hidden="true"></i></div>
+            <h3>Sem investimentos</h3>
+          </article>
+        </div>
+
+        <p class="how-note animate">Consulte regras e condições. Desconto flexível para cada estado.</p>
+      </div>
+    </section>
+
+    <!-- Quem Somos -->
+    <section class="section section-about" id="quem-somos">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Quem Somos</span>
+          <h2 class="section-title">Uma empresa feita para <strong>transformar</strong> a forma como você consome energia e se conecta</h2>
+          <p class="section-lead">Nascemos com a missão de levar sustentabilidade, praticidade e economia através de fontes energéticas limpas e de uma conectividade que realmente funciona — para pessoas e empresas em todo o Brasil.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card animate">
+            <div class="about-card-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+            <h3>Sustentabilidade</h3>
+            <p>Energia solar e hidrelétrica, regulamentadas pela ANEEL, com impacto real no meio ambiente.</p>
+          </div>
+          <div class="about-card animate">
+            <div class="about-card-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+            <h3>Inovação</h3>
+            <p>Tecnologia e processos 100% digitais para você contratar e acompanhar tudo de forma simples.</p>
+          </div>
+          <div class="about-card animate">
+            <div class="about-card-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+            <h3>Confiança</h3>
+            <p>Milhares de clientes ativos, suporte humanizado e transparência em cada etapa.</p>
+          </div>
+        </div>
+        <div class="about-cta animate">
+          <a href="#solucoes" class="btn btn-primary"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i> Ver nossas soluções</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soluções -->
+    <section class="section section-solutions" id="solucoes">
+      <div class="container">
+        <div class="section-header section-header-light animate">
+          <span class="section-tag">Soluções</span>
+          <h2 class="section-title">Energia e conectividade sob medida para <strong>você e sua empresa</strong></h2>
+          <p class="section-lead">Escolha a solução que combina com seu perfil e comece a economizar com segurança e suporte especializado.</p>
+        </div>
+        <div class="solutions-grid">
+          <article class="solution-card animate" data-solution="conexao-green">
+            <div class="solution-card-media">
+              <img src="assets/img/solucoes/conexao-green.webp" alt="Conexão Green" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+<span class="solution-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+              <h3>Conexão Green</h3>
+              </div>
+              <p>Economia e sustentabilidade sem investimentos. Até 15% de desconto na sua conta de energia.</p>
+              <a href="solucoes/conexao-green.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+          <article class="solution-card animate" data-solution="conexao-livre">
+            <div class="solution-card-media">
+              <img src="assets/img/solucoes/conexao-livre.webp" alt="Conexão Livre" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+<span class="solution-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span>
+              <h3>Conexão Livre</h3>
+              </div>
+              <p>Solução energética para consumidores de média e alta tensão. Até 30% de desconto.</p>
+              <a href="solucoes/conexao-livre.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+          <article class="solution-card animate" data-solution="conexao-solar">
+            <div class="solution-card-media">
+              <img src="assets/img/solucoes/conexao-solar.webp" alt="Conexão Solar" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+                <span class="solution-icon"><i data-lucide="sun"></i></span>
+                <h3>Conexão Solar</h3>
+              </div>
+              <p>Economia imediata com placa solar sem investimento. Até 20% de desconto na conta de energia.</p>
+              <a href="solucoes/conexao-solar.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+          <article class="solution-card animate" data-solution="conexao-placas">
+            <div class="solution-card-media">
+              <img src="assets/img/solucoes/conexao-placas.webp" alt="Conexão Placas" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+<span class="solution-icon"><i class="fa-solid fa-solar-panel" aria-hidden="true"></i></span>
+              <h3>Conexão Placas</h3>
+              </div>
+              <p>Gere sua própria energia com placas solares. Até 95% de desconto na conta de energia.</p>
+              <a href="solucoes/conexao-placas.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+          <article class="solution-card animate" data-solution="conexao-telecom">
+            <div class="solution-card-media">
+              <img src="assets/img/solucoes/conexao-telecom.webp" alt="Conexão Telecom" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+                <span class="solution-icon"><i data-lucide="wifi"></i></span>
+                <h3>Conexão Telecom</h3>
+              </div>
+              <p>Internet rápida, eficiente e com planos acessíveis para sua casa ou empresa.</p>
+              <a href="solucoes/conexao-telecom.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+          <article class="solution-card animate" data-solution="conexao-expansao">
+            <div class="solution-card-media">
+              <img src="assets/img/conexaoexpansão.jpg" alt="Conexão Expansão - Seja um licenciado iGreen Energy" loading="lazy" decoding="async">
+            </div>
+            <div class="solution-card-body">
+              <div class="solution-card-header">
+<span class="solution-icon"><i class="fa-solid fa-user-plus" aria-hidden="true"></i></span>
+              <h3>Conexão Expansão</h3>
+              </div>
+              <p>Seja um licenciado iGreen Energy. Expanda sua atuação com energia e conectividade, com suporte e modelo de negócio que fazem a diferença.</p>
+              <a href="solucoes/conexao-expansao.html" class="btn btn-card">Saiba mais</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="section section-benefits" id="beneficios">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Benefícios</span>
+          <h2 class="section-title">Por que milhares de clientes escolhem a <strong>Igreen Energy</strong></h2>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i class="fa-solid fa-coins" aria-hidden="true"></i></span>
+            <h3>Economia real</h3>
+            <p>Descontos diretos na conta de luz e planos de telefonia que evitam desperdício de dados.</p>
+          </div>
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i data-lucide="settings"></i></span>
+            <h3>Praticidade</h3>
+            <p>Cadastro 100% digital, sem obras desnecessárias e suporte para tirar dúvidas quando precisar.</p>
+          </div>
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span>
+            <h3>Sustentabilidade</h3>
+            <p>Energia de fontes renováveis, alinhada a práticas ESG e a um futuro mais limpo.</p>
+          </div>
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i data-lucide="shield-check"></i></span>
+            <h3>Confiança</h3>
+            <p>Regulamentação ANEEL, contratos transparentes e sem fidelidade obrigatória.</p>
+          </div>
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+            <h3>Resultado</h3>
+            <p>Para residências e empresas: menos gastos fixos e mais previsibilidade no orçamento.</p>
+          </div>
+          <div class="benefit-item animate">
+            <span class="benefit-icon"><i data-lucide="headphones"></i></span>
+            <h3>Suporte</h3>
+            <p>Atendimento humanizado e acompanhamento para você aproveitar ao máximo cada solução.</p>
+          </div>
+        </div>
+        <div class="benefits-cta">
+          <a href="#contato" class="btn btn-primary btn-lg"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i> Começar agora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa de calor -->
+    <section class="section section-heatmap" id="mapa-calor">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Rankings</span>
+          <h2 class="section-title">Mapa de <strong>calor</strong></h2>
+          <p class="section-lead">Veja a presença da iGreen Energy por cidades. Explore o mapa interativo e confira onde estamos.</p>
+        </div>
+        <div class="heatmap-embed animate">
+          <iframe src="https://rankings.igreenenergy.com.br/mapa-cidades" title="Mapa de cidades iGreen Energy - Rankings" loading="lazy" class="heatmap-iframe"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- App iGreen Club -->
+    <section class="section section-app" id="app-igreen-club">
+      <div class="container">
+        <div class="app-grid">
+          <div class="app-content animate">
+            <span class="section-tag">Aplicativo</span>
+            <h2 class="section-title">Aplicativo <strong>iGreen Club</strong></h2>
+            <p class="section-lead">Um app exclusivo para clientes iGreen com acompanhamento da economia, 2ª via de boleto, suporte e benefícios em milhares de lojas.</p>
+
+            <ul class="app-features">
+              <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Acompanhamento da economia</li>
+              <li><i class="fa-solid fa-file-invoice" aria-hidden="true"></i> Emissão da 2ª via do boleto</li>
+              <li><i class="fa-solid fa-tags" aria-hidden="true"></i> Descontos em milhares de lojas</li>
+              <li><i class="fa-solid fa-phone" aria-hidden="true"></i> Acesso ao suporte</li>
+            </ul>
+
+            <div class="app-ctas">
+              <a href="#contato" class="btn btn-primary"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i> Quero ser cliente</a>
+              <a href="#solucoes" class="btn btn-outline"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Ver Conexão Green</a>
+            </div>
+          </div>
+
+          <div class="app-visual animate">
+            <div class="app-card">
+              <img src="assets/igreen/igreen-club-app.png" alt="Telas do aplicativo iGreen Club" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos (vídeo único) -->
+    <section class="section section-testimonials" id="depoimentos">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Depoimentos</span>
+          <h2 class="section-title">O que nossos <strong>clientes</strong> dizem</h2>
+          <p class="section-lead">Prova social de quem já economiza e se conecta com a Igreen.</p>
+        </div>
+        <div class="testimonials-video-wrap animate">
+          <div class="video-shell" data-video-shell data-video-start-muted>
+            <video class="video-el" id="depoimentosVideo" playsinline preload="metadata" loop aria-label="Depoimentos de clientes iGreen" controlslist="nodownload noplaybackrate">
+              <source src="assets/videos/depoimentos.mp4" type="video/mp4">
+              Seu navegador não suporta vídeo HTML5.
+            </video>
+            <button class="video-overlay-play" type="button" aria-label="Reproduzir vídeo" data-video-play>
+              <span class="video-overlay-icon" aria-hidden="true"><i data-lucide="play"></i></span>
+              <span class="video-overlay-text">Assistir depoimentos</span>
+            </button>
+            <div class="video-controls" data-video-controls>
+              <div class="video-progress">
+                <input class="video-progress-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progresso do vídeo" data-video-progress>
+              </div>
+              <div class="video-controls-row">
+                <div class="video-controls-left">
+                  <button class="video-btn" type="button" aria-label="Play/Pause" data-video-toggle>
+                    <i data-lucide="play" class="video-icon" data-video-icon="play"></i>
+                    <i data-lucide="pause" class="video-icon is-hidden" data-video-icon="pause"></i>
+                  </button>
+                  <button class="video-btn" type="button" aria-label="Ativar/Desativar som" data-video-mute>
+                    <i data-lucide="volume-2" class="video-icon" data-video-icon="volOn"></i>
+                    <i data-lucide="volume-x" class="video-icon is-hidden" data-video-icon="volOff"></i>
+                  </button>
+                  <div class="video-volume">
+                    <input class="video-volume-range" type="range" min="0" max="1" value="1" step="0.01" aria-label="Volume" data-video-volume>
+                  </div>
+                  <span class="video-time" aria-label="Tempo do vídeo" data-video-time>0:00 / 0:00</span>
+                </div>
+                <div class="video-controls-right">
+                  <button class="video-btn" type="button" aria-label="Tela cheia" data-video-fullscreen>
+                    <i data-lucide="maximize-2" class="video-icon"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final / Contato -->
+    <section class="section section-cta" id="contato">
+      <div class="container">
+        <div class="cta-box animate">
+          <h2 class="cta-title">Pronto para economizar e se conectar de forma inteligente?</h2>
+          <p class="cta-text">Fale com um especialista. Sem compromisso. Atendimento humanizado e proposta sob medida para você ou sua empresa.</p>
+          <div class="cta-buttons">
+            <a href="https://wa.me/5532998590839?text=Olá! Gostaria de falar com um Especialista da iGreen Energy sobre as soluções de energia e telecom." class="btn btn-primary btn-lg btn-whatsapp" target="_blank" rel="noopener noreferrer">
+              <span class="whatsapp-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span>
+              <span>Falar no WhatsApp</span>
+            </a>
+            <a href="tel:+5532998590839" class="btn btn-outline btn-lg">Ligar agora</a>
+          </div>
+          <p class="cta-note">Ou preencha o formulário abaixo e retornaremos em breve.</p>
+        </div>
+        <form class="contact-form" action="#" method="post" id="form-contato">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+            </div>
+            <div class="form-group">
+              <label for="interesse">Tenho interesse em</label>
+              <select id="interesse" name="interesse">
+                <option value="">Selecione</option>
+                <option value="conexao-green">Conexão Green</option>
+                <option value="conexao-livre">Conexão Livre</option>
+                <option value="conexao-solar">Conexão Solar</option>
+                <option value="conexao-placas">Conexão Placas</option>
+                <option value="conexao-telecom">Conexão Telecom</option>
+                <option value="conexao-expansao">Conexão Expansão</option>
+                <option value="mais-de-uma">Mais de uma solução</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group form-group-full">
+            <label for="mensagem">Mensagem (opcional)</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte brevemente sua necessidade ou dúvida."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Enviar e solicitar orçamento</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Chat Paulo Farinha - Licenciado iGreen -->
+  <div class="chat-widget" data-chat-widget aria-live="polite" aria-label="Paulo Farinha, licenciado da iGreen">
+    <div class="chat-widget-zone" data-chat-widget-zone>
+      <div class="chat-teaser-wrap" data-chat-teaser-wrap>
+        <button class="chat-teaser-close" type="button" data-chat-teaser-close aria-label="Fechar mensagem">&times;</button>
+        <button class="chat-teaser" type="button" data-chat-teaser>
+          <div class="chat-teaser-avatar">
+            <img src="assets/img/iamgem-avatar.jpeg" alt="Paulo Farinha, licenciado da iGreen">
+          </div>
+          <div class="chat-teaser-text">
+            <span class="chat-teaser-name">Paulo Farinha | iGreen</span>
+            <span class="chat-teaser-message">
+              Olá, eu sou o Paulo Farinha.<br>
+              Como posso te ajudar?😊
+            </span>
+            <span class="chat-teaser-cta">Clique para conversar</span>
+          </div>
+        </button>
+      </div>
+      <a href="https://wa.me/5532998590839?text=Olá! Gostaria de falar com um Especialista da iGreen Energy sobre as soluções de energia e telecom." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Igreen Energy pelo WhatsApp">
+        <span class="whatsapp-float-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+      </a>
+    </div>
+
+    <div class="chat-window" data-chat-window aria-hidden="true">
+      <header class="chat-header">
+        <div class="chat-header-avatar">
+          <img src="assets/img/iamgem-avatar.jpeg" alt="Paulo Farinha, licenciado da iGreen">
+        </div>
+        <div class="chat-header-info">
+          <strong>Paulo Farinha, licenciado da iGreen</strong>
+          <span>online • atendimento rápido</span>
+        </div>
+        <button class="chat-close" type="button" data-chat-close aria-label="Fechar conversa">&times;</button>
+      </header>
+      <div class="chat-body">
+        <div class="chat-messages" data-chat-messages>
+          <!-- mensagens entram aqui via JS -->
+          <div class="chat-typing is-hidden" data-chat-typing>
+            <div class="chat-typing-avatar">
+              <img src="assets/img/iamgem-avatar.jpeg" alt="" role="presentation">
+            </div>
+            <div class="chat-typing-dots">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <div class="chat-input-wrap is-hidden" data-chat-input-wrap>
+          <input type="text" class="chat-input" data-chat-input placeholder="Digite aqui..." autocomplete="off" aria-label="Mensagem">
+          <button type="button" class="chat-send" data-chat-send aria-label="Enviar">&rarr;</button>
+        </div>
+        <div class="chat-options is-hidden" data-chat-options></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo">
+            <img src="assets/img/igreen-logo-official.png" alt="iGreen Energy | Telecom" class="logo-img logo-img-footer" width="189" height="60">
+          </a>
+          <p>Energia limpa e conectividade para residências e empresas. Economia, sustentabilidade e suporte que fazem a diferença.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram Igreen Energy">Instagram</a>
+            <a href="#" aria-label="Facebook Igreen Energy">Facebook</a>
+            <a href="https://wa.me/5532998590839" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><span class="whatsapp-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span> WhatsApp</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Soluções</h4>
+          <ul>
+            <li><a href="solucoes/conexao-green.html">Conexão Green</a></li>
+            <li><a href="solucoes/conexao-livre.html">Conexão Livre</a></li>
+            <li><a href="solucoes/conexao-solar.html">Conexão Solar</a></li>
+            <li><a href="solucoes/conexao-placas.html">Conexão Placas</a></li>
+            <li><a href="solucoes/conexao-telecom.html">Conexão Telecom</a></li>
+            <li><a href="solucoes/conexao-expansao.html">Conexão Expansão</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <p><a href="tel:+5532998590839">(32) 99859-0839</a></p>
+          <p><a href="https://wa.me/5532998590839" target="_blank" rel="noopener noreferrer"><span class="whatsapp-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span> WhatsApp</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Igreen Energy | Telecom. Todos os direitos reservados.</p>
+        <p>Consulte regras e condições dos serviços. Descontos variam por estado e perfil de consumo.</p>
+        <p>
+          Paulo Farinha – Licenciado Autorizado IGREEN ENERGY/TELECOM • ID 15114<br>
+          Este site não é um site oficial da IGREEN ENERGY. Trata-se de página de um licenciado autorizado.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste de envio de lead</title>
+  <style>
+    body { font-family: sans-serif; max-width: 480px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { font-size: 1.25rem; }
+    button { padding: 12px 20px; background: #00a86b; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-size: 1rem; }
+    button:hover { background: #008f5a; }
+    #result { margin-top: 1rem; padding: 12px; border-radius: 8px; white-space: pre-wrap; }
+    #result.ok { background: #e5f9f0; color: #0d5c3a; }
+    #result.err { background: #fee; color: #c00; }
+  </style>
+</head>
+<body>
+  <h1>Teste de envio de lead para a planilha</h1>
+  <p>Clique no botão para enviar um lead de teste. Depois confira se a linha apareceu na planilha.</p>
+  <button type="button" id="send">Enviar lead de teste</button>
+  <div id="result"></div>
+
+  <script>
+    var URL = 'https://script.google.com/macros/s/AKfycbwG5T6cKwqvxxWtzMNneq4z_jzfR9gdR0Xk4Zd7f8LEmZYM_MEk0dK0GdusFOYO0siF/exec';
+    var payload = {
+      nome: 'Teste Lead',
+      telefone: '(32) 99999-0000',
+      interesse: 'Falar com um especialista',
+      origem: 'Landing Page - Chat'
+    };
+
+    document.getElementById('send').onclick = function () {
+      var result = document.getElementById('result');
+      result.textContent = 'Enviando...';
+      result.className = '';
+
+      fetch(URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain' },
+        body: JSON.stringify(payload),
+        mode: 'cors'
+      })
+        .then(function (r) { return r.text(); })
+        .then(function (text) {
+          try {
+            var data = JSON.parse(text);
+            result.textContent = data.ok ? 'Lead enviado com sucesso. Confira a planilha.' : 'Erro: ' + (data.error || text);
+            result.className = data.ok ? 'ok' : 'err';
+          } catch (_) {
+            result.textContent = 'Resposta: ' + text;
+            result.className = 'ok';
+          }
+        })
+        .catch(function (err) {
+          result.textContent = 'Erro de rede: ' + err.message;
+          result.className = 'err';
+        });
+    };
+  </script>
+</body>
+</html>

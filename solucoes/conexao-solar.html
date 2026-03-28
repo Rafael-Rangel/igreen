@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conexão Solar - Kit fotovoltaico no seu telhado sem investir nada. Economia desde o primeiro mês e usina 100% sua ao final do contrato.">
+  <title>Conexão Solar | Igreen Energy – Energia solar sem investimento</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png" sizes="192x192">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="Igreen Energy Telecom - Início">
+        <img src="../assets/img/igreen-logo-official.png" alt="iGreen Energy | Telecom" class="logo-img" width="189" height="60">
+      </a>
+      <nav class="nav" aria-label="Menu principal">
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="../index.html#home">Início</a></li>
+          <li><a href="../index.html#quem-somos">Quem Somos</a></li>
+          <li class="nav-item-dropdown">
+            <a href="../index.html#solucoes" class="nav-dropdown-trigger">Soluções <i data-lucide="chevron-down" class="nav-dropdown-arrow" aria-hidden="true"></i></a>
+            <ul class="nav-dropdown">
+              <li><a href="conexao-green.html">Conexão Green</a></li>
+              <li><a href="conexao-livre.html">Conexão Livre</a></li>
+              <li><a href="conexao-solar.html">Conexão Solar</a></li>
+              <li><a href="conexao-placas.html">Conexão Placas</a></li>
+              <li><a href="conexao-telecom.html">Conexão Telecom</a></li>
+              <li><a href="conexao-expansao.html">Conexão Expansão</a></li>
+            </ul>
+          </li>
+          <li><a href="../index.html#beneficios">Benefícios</a></li>
+          <li><a href="../index.html#numeros">Números</a></li>
+          <li><a href="../index.html#galeria">Galeria</a></li>
+          <li><a href="../index.html#depoimentos">Depoimentos</a></li>
+          <li><a href="../index.html#contato" class="btn btn-nav">Solicitar Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: headline + vídeo como player (igual à home) -->
+    <section class="hero hero-solution" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-content animate">
+          <p class="hero-badge"><i class="fa-solid fa-sun icon-inline" aria-hidden="true"></i> Soluções</p>
+          <h1 class="hero-title">Conexão <strong>Solar</strong></h1>
+          <p class="hero-subtitle">A independência energética definitiva para o seu imóvel: produza sua própria energia e valorize o patrimônio. Durante o contrato (ex.: 6 anos), você usa o sistema com desconto na conta, manutenção e seguro — ao final, a usina é 100% sua.</p>
+          <div class="hero-ctas">
+            <a href="../index.html#contato" class="btn btn-primary btn-lg">Simular Conexão Solar</a>
+            <a href="../index.html#solucoes" class="btn btn-outline btn-lg">Ver outras soluções</a>
+          </div>
+        </div>
+        <div class="hero-visual animate">
+          <div class="hero-media">
+            <div class="video-shell" data-video-shell>
+              <video class="video-el" id="heroVideo" playsinline preload="metadata" loop aria-label="Conexão Solar - Energia no seu telhado" controlslist="nodownload noplaybackrate">
+                <source src="../assets/videos/conexaosolar.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo HTML5.
+              </video>
+              <button class="video-overlay-play" type="button" aria-label="Reproduzir vídeo" data-video-play>
+                <span class="video-overlay-icon" aria-hidden="true"><i data-lucide="play"></i></span>
+                <span class="video-overlay-text">Assistir vídeo</span>
+              </button>
+              <div class="video-controls" data-video-controls>
+                <div class="video-progress">
+                  <input class="video-progress-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progresso do vídeo" data-video-progress>
+                </div>
+                <div class="video-controls-row">
+                  <div class="video-controls-left">
+                    <button class="video-btn" type="button" aria-label="Play/Pause" data-video-toggle>
+                      <i data-lucide="play" class="video-icon" data-video-icon="play"></i>
+                      <i data-lucide="pause" class="video-icon is-hidden" data-video-icon="pause"></i>
+                    </button>
+                    <button class="video-btn" type="button" aria-label="Ativar/Desativar som" data-video-mute>
+                      <i data-lucide="volume-2" class="video-icon" data-video-icon="volOn"></i>
+                      <i data-lucide="volume-x" class="video-icon is-hidden" data-video-icon="volOff"></i>
+                    </button>
+                    <div class="video-volume">
+                      <input class="video-volume-range" type="range" min="0" max="1" value="1" step="0.01" aria-label="Volume" data-video-volume>
+                    </div>
+                    <span class="video-time" aria-label="Tempo do vídeo" data-video-time>0:00 / 0:00</span>
+                  </div>
+                  <div class="video-controls-right">
+                    <button class="video-btn" type="button" aria-label="Tela cheia" data-video-fullscreen>
+                      <i data-lucide="maximize-2" class="video-icon"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conteúdo da solução -->
+    <section class="section section-solutions" id="conteudo">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Instalação de painéis</span>
+          <h2 class="section-title">Conexão <strong>Solar</strong></h2>
+          <p class="section-lead">Cada solução foi criada para atender a um perfil específico, garantindo que nenhum cliente fique de fora da revolução da energia limpa.</p>
+        </div>
+        <p class="solution-desc animate">Para quem quer produzir a própria energia e valorizar o patrimônio, com equipamento no telhado e modelo que dispensa investimento inicial tradicional.</p>
+        <div class="solution-detail-cards">
+          <div class="solution-detail-card solution-detail-card--icon animate">
+            <div class="solution-detail-card-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></div>
+            <h4>Vantagem</h4>
+            <p>Redução na conta de energia com desconto a longo prazo, mês após mês.</p>
+          </div>
+          <div class="solution-detail-card solution-detail-card--icon animate">
+            <div class="solution-detail-card-icon" aria-hidden="true"><i class="fa-solid fa-house-circle-check"></i></div>
+            <h4>Benefício</h4>
+            <p>Valorização imediata do imóvel e proteção total contra aumentos nas tarifas de energia.</p>
+          </div>
+          <div class="solution-detail-card solution-detail-card--icon animate">
+            <div class="solution-detail-card-icon" aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h4>Característica</h4>
+            <p>Instalação de equipamentos de alta tecnologia com garantia de longa duração. Ao final do contrato (por exemplo, 6 anos), o sistema passa para o seu nome: nesse período você recebeu o sistema, não gastou com compra à vista, não fez financiamento bancário, não se endividou, pagou a energia com desconto e ainda teve manutenção e seguro. O contrato obriga o fundo de investimento a manter 100% do funcionamento durante todo o período.</p>
+          </div>
+        </div>
+
+        <p class="solution-subhead animate">Por que escolher a Conexão Solar</p>
+        <div class="solution-icon-grid">
+          <div class="solution-icon-card animate">
+            <div class="solution-icon-card-icon" aria-hidden="true"><i class="fa-solid fa-sun"></i></div>
+            <h3>Produção própria</h3>
+            <p>Gere no telhado e consuma de forma inteligente, com projeto dimensionado para o seu perfil.</p>
+          </div>
+          <div class="solution-icon-card animate">
+            <div class="solution-icon-card-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Previsibilidade</h3>
+            <p>Menos surpresas na fatura e mais controle sobre um custo fixo estrutural do imóvel.</p>
+          </div>
+          <div class="solution-icon-card animate">
+            <div class="solution-icon-card-icon" aria-hidden="true"><i class="fa-solid fa-key"></i></div>
+            <h3>Sistema seu no final</h3>
+            <p>Ao término do contrato, a usina fotovoltaica é transferida para você — patrimônio que continua gerando economia.</p>
+          </div>
+          <div class="solution-icon-card animate">
+            <div class="solution-icon-card-icon" aria-hidden="true"><i class="fa-solid fa-helmet-safety"></i></div>
+            <h3>Operação garantida</h3>
+            <p>Equipe e contrato alinhados para desempenho: manutenção e seguro no período acordado.</p>
+          </div>
+        </div>
+
+        <div class="solution-callout animate">
+          <div class="solution-callout-icon" aria-hidden="true"><i class="fa-solid fa-file-contract"></i></div>
+          <p><strong>Fundo de investimento e contrato claro:</strong> a proposta une desconto na energia, suporte operacional e regra de transferência do sistema — tudo explicado antes da assinatura.</p>
+        </div>
+
+        <div class="solution-stat-row">
+          <div class="solution-stat animate">
+            <strong>6+</strong>
+            <span>Anos típicos de contrato (ajustável)</span>
+          </div>
+          <div class="solution-stat animate">
+            <strong>100%</strong>
+            <span>Funcionamento assegurado no período</span>
+          </div>
+          <div class="solution-stat animate">
+            <strong>1×</strong>
+            <span>Telhado que vira ativo no seu nome</span>
+          </div>
+        </div>
+
+        <div class="solutions-cta animate">
+          <p>Não sabe qual solução combina com você?</p>
+          <a href="../index.html#contato" class="btn btn-primary"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale com um especialista</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-solution-extra section-solution-extra--light" aria-labelledby="solar-jornada">
+      <div class="container">
+        <div class="section-header animate">
+          <span class="section-tag">Do projeto ao telhado</span>
+          <h2 class="section-title" id="solar-jornada">Instalação de painéis com <strong>inteligência financeira</strong></h2>
+          <p class="section-lead">A Conexão Solar une engenharia fotovoltaica e modelo de pagamento pensado para quem quer resultado sem abrir mão de segurança jurídica.</p>
+        </div>
+        <div class="solution-split solution-split--reverse animate">
+          <div class="solution-split-media">
+            <img src="../assets/img/solucoes/conexao-solar.webp" alt="Painéis solares instalados — Conexão Solar iGreen" width="800" height="600" loading="lazy" decoding="async">
+          </div>
+          <div class="solution-split-content">
+            <h3>Sua jornada resumida</h3>
+            <ul class="solution-split-list">
+              <li>Análise do consumo e viabilidade técnica do imóvel.</li>
+              <li>Projeto, instalação e homologação com a distribuidora.</li>
+              <li>Economia na fatura durante o contrato, com operação assistida.</li>
+              <li>Ao final: sistema em seu nome, gerando energia por muitos anos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-cta" id="contato">
+      <div class="container">
+        <div class="cta-box animate">
+          <h2 class="cta-title">Pronto para ter energia solar no seu telhado?</h2>
+          <p class="cta-text">Solicite uma simulação sem compromisso. Nossa equipe retorna em breve.</p>
+          <div class="cta-buttons">
+            <a href="https://wa.me/5532998590839?text=Olá! Gostaria de simular a Conexão Solar." class="btn btn-primary btn-lg btn-whatsapp" target="_blank" rel="noopener noreferrer">
+              <span class="whatsapp-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span>
+              <span>Falar no WhatsApp</span>
+            </a>
+            <a href="../index.html#contato" class="btn btn-outline btn-lg">Ver formulário</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5532998590839?text=Olá! Gostaria de saber mais sobre a Conexão Solar." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Igreen Energy">
+    <span class="whatsapp-float-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo footer-logo">
+            <img src="../assets/img/igreen-logo-official.png" alt="iGreen Energy | Telecom" class="logo-img logo-img-footer" width="189" height="60">
+          </a>
+          <p>Energia limpa e conectividade para residências e empresas.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Soluções</h4>
+          <ul>
+            <li><a href="conexao-green.html">Conexão Green</a></li>
+            <li><a href="conexao-livre.html">Conexão Livre</a></li>
+            <li><a href="conexao-solar.html">Conexão Solar</a></li>
+            <li><a href="conexao-placas.html">Conexão Placas</a></li>
+            <li><a href="conexao-telecom.html">Conexão Telecom</a></li>
+            <li><a href="conexao-expansao.html">Conexão Expansão</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <p><a href="tel:+5532998590839">(32) 99859-0839</a></p>
+          <p><a href="https://wa.me/5532998590839" target="_blank" rel="noopener noreferrer"><span class="whatsapp-icon"><i class="fa-brands fa-whatsapp"  aria-hidden="true"></i></span> WhatsApp</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Igreen Energy | Telecom. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>if (typeof lucide !== 'undefined') lucide.createIcons();</script>
+</body>
+</html>
